@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Appetite Momos | Fresh Online Ordering</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Sticky Header -->
+  <header class="header" id="top">
+    <div class="container nav-wrap">
+      <a href="#home" class="brand" aria-label="The Appetite Momos Home">
+        <img src="assets/logo/appetite-momos-logo.png" alt="The Appetite Momos Logo" class="brand-logo" data-fallback="logo" />
+        <span class="brand-text">THE APPETITE <strong>MOMOS</strong></span>
+      </a>
+
+      <nav class="nav" id="mainNav">
+        <a href="#home">Home</a>
+        <a href="#veg-momos">Veg Momos</a>
+        <a href="#nonveg-momos">Non-Veg Momos</a>
+        <a href="#sides-snacks">Sides &amp; Snacks</a>
+        <a href="#beverages-mojito">Beverages</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="searchToggleBtn" aria-label="Search menu">🔍</button>
+        <button class="cart-pill" id="openCartBtn" aria-label="Open shopping cart">
+          🛒 <span id="navCartCount">0</span>
+        </button>
+        <button class="hamburger" id="hamburgerBtn" aria-label="Toggle menu">☰</button>
+      </div>
+    </div>
+
+    <div class="search-drawer hidden" id="searchDrawer">
+      <div class="container search-inner">
+        <input type="search" id="menuSearchInput" placeholder="Search momos, fries, shakes, mojitos..." autocomplete="off" />
+        <button class="btn btn-sm btn-ghost" id="clearSearchBtn">Clear</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-slides" id="heroSlides"></div>
+    <div class="hero-scrim"></div>
+    <div class="container hero-content">
+      <span class="hero-badge">Ambernath East • Freshly Steamed &amp; Crispy</span>
+      <h1>CRAVINGS? WE'VE GOT YOUR MOMOS!</h1>
+      <p>Fresh, Delicious &amp; Made to Make You Smile.</p>
+      <div class="hero-actions">
+        <a href="#veg-momos" class="btn btn-primary">ORDER NOW</a>
+        <a href="#collections" class="btn btn-light">EXPLORE MENU</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Horizontal Auto-Scrolling Collections -->
+  <section class="section section-cream" id="collections">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Curated Cravings</span>
+        <h2>Signature Collections</h2>
+        <p>Double-tap or double-click any photo to inspect it full-screen.</p>
+      </div>
+
+      <div class="carousel-group">
+        <div class="carousel-top">
+          <h3>Bestselling Momos</h3>
+          <div class="carousel-controls">
+            <button class="arrow-btn" data-track="trackBestsellers" data-dir="-1" aria-label="Scroll left">‹</button>
+            <button class="arrow-btn" data-track="trackBestsellers" data-dir="1" aria-label="Scroll right">›</button>
+          </div>
+        </div>
+        <div class="carousel-track" id="trackBestsellers"></div>
+      </div>
+
+      <div class="carousel-group">
+        <div class="carousel-top">
+          <h3>Crispy Fried Specials</h3>
+          <div class="carousel-controls">
+            <button class="arrow-btn" data-track="trackFried" data-dir="-1" aria-label="Scroll left">‹</button>
+            <button class="arrow-btn" data-track="trackFried" data-dir="1" aria-label="Scroll right">›</button>
+          </div>
+        </div>
+        <div class="carousel-track" id="trackFried"></div>
+      </div>
+
+      <div class="carousel-group">
+        <div class="carousel-top">
+          <h3>Veg Favourites</h3>
+          <div class="carousel-controls">
+            <button class="arrow-btn" data-track="trackVegFav" data-dir="-1" aria-label="Scroll left">‹</button>
+            <button class="arrow-btn" data-track="trackVegFav" data-dir="1" aria-label="Scroll right">›</button>
+          </div>
+        </div>
+        <div class="carousel-track" id="trackVegFav"></div>
+      </div>
+
+      <div class="carousel-group">
+        <div class="carousel-top">
+          <h3>Non-Veg Favourites</h3>
+          <div class="carousel-controls">
+            <button class="arrow-btn" data-track="trackNonVegFav" data-dir="-1" aria-label="Scroll left">‹</button>
+            <button class="arrow-btn" data-track="trackNonVegFav" data-dir="1" aria-label="Scroll right">›</button>
+          </div>
+        </div>
+        <div class="carousel-track" id="trackNonVegFav"></div>
+      </div>
+
+      <div class="carousel-group">
+        <div class="carousel-top">
+          <h3>Delicious Sides</h3>
+          <div class="carousel-controls">
+            <button class="arrow-btn" data-track="trackSides" data-dir="-1" aria-label="Scroll left">‹</button>
+            <button class="arrow-btn" data-track="trackSides" data-dir="1" aria-label="Scroll right">›</button>
+          </div>
+        </div>
+        <div class="carousel-track" id="trackSides"></div>
+      </div>
+
+      <div class="carousel-group">
+        <div class="carousel-top">
+          <h3>Shakes &amp; Mojitos</h3>
+          <div class="carousel-controls">
+            <button class="arrow-btn" data-track="trackDrinks" data-dir="-1" aria-label="Scroll left">‹</button>
+            <button class="arrow-btn" data-track="trackDrinks" data-dir="1" aria-label="Scroll right">›</button>
+          </div>
+        </div>
+        <div class="carousel-track" id="trackDrinks"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Veg Momos -->
+  <section class="section" id="veg-momos">
+    <div class="container">
+      <div class="section-head menu-banner veg-banner">
+        <span class="diet-badge veg"><i class="dot"></i> Pure Veg</span>
+        <h2>Veg Momos</h2>
+        <p>Select preparation (Steam / Fried) and size (Half / Full) before adding to your cart.</p>
+      </div>
+      <div class="menu-grid" id="vegMomosGrid"></div>
+    </div>
+  </section>
+
+  <!-- Non-Veg Momos -->
+  <section class="section section-ivory" id="nonveg-momos">
+    <div class="container">
+      <div class="section-head menu-banner nonveg-banner">
+        <span class="diet-badge nonveg"><i class="dot"></i> Non-Veg</span>
+        <h2>Non-Veg Momos</h2>
+        <p>Juicy chicken &amp; nawabi mutton fillings served hot with signature chutneys.</p>
+      </div>
+      <div class="menu-grid" id="nonVegMomosGrid"></div>
+    </div>
+  </section>
+
+  <!-- Sides & Snacks -->
+  <section class="section" id="sides-snacks">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Crunch &amp; Share</span>
+        <h2>Sides &amp; Snacks</h2>
+      </div>
+
+      <h3 class="sub-heading">Fries</h3>
+      <div class="menu-grid" id="friesGrid"></div>
+
+      <h3 class="sub-heading"><span class="diet-dot veg"></span> Veg Snacks</h3>
+      <div class="menu-grid" id="vegSnacksGrid"></div>
+
+      <h3 class="sub-heading"><span class="diet-dot nonveg"></span> Non-Veg Snacks</h3>
+      <div class="menu-grid" id="nonVegSnacksGrid"></div>
+    </div>
+  </section>
+
+  <!-- Beverages & Mojito -->
+  <section class="section section-cream" id="beverages-mojito">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Sip &amp; Refresh</span>
+        <h2>Beverages &amp; Mojito</h2>
+      </div>
+
+      <h3 class="sub-heading">Thick Shakes &amp; Cold Coffee</h3>
+      <div class="menu-grid" id="beveragesGrid"></div>
+
+      <h3 class="sub-heading">Mojitos &amp; Coolers</h3>
+      <div class="menu-grid" id="mojitoGrid"></div>
+    </div>
+  </section>
+
+  <!-- Contact & Location -->
+  <section class="section" id="contact">
+    <div class="container contact-card">
+      <div>
+        <span class="kicker">Visit or Order</span>
+        <h2>THE APPETITE MOMOS</h2>
+        <p class="address">
+          Rochlani Sadan, Beside Garage, Plot No. 550,<br />
+          Kher Section, Ambernath East.
+        </p>
+        <p class="phones">Primary WhatsApp: <strong>8149751480</strong> • Secondary: <strong>9158436456</strong></p>
+        <div class="contact-actions">
+          <a id="contactWhatsAppBtn" href="#" target="_blank" rel="noopener" class="btn btn-primary">WhatsApp Order</a>
+          <a href="tel:8149751480" class="btn btn-outline">Call 8149751480</a>
+          <a href="https://maps.google.com/?q=Rochlani+Sadan+Kher+Section+Ambernath+East" target="_blank" rel="noopener" class="btn btn-outline">Google Maps</a>
+          <a href="https://instagram.com" target="_blank" rel="noopener" class="btn btn-ghost">Instagram (Placeholder)</a>
+        </div>
+      </div>
+      <div class="order-note-box">
+        <h4>Minimum Order: ₹300</h4>
+        <p>Add items to your bag, review your summary, and send the pre-filled order directly to our WhatsApp.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand footer-brand">
+          <img src="assets/logo/appetite-momos-logo.png" alt="The Appetite Momos" class="brand-logo" data-fallback="logo" />
+          <span class="brand-text">THE APPETITE <strong>MOMOS</strong></span>
+        </div>
+        <p>Rochlani Sadan, Beside Garage, Plot No. 550, Kher Section, Ambernath East.</p>
+        <p>Phones: 8149751480 / 9158436456</p>
+        <p>Hours: Daily 12:00 PM – 11:00 PM (Placeholder)</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#veg-momos">Veg Momos</a></li>
+          <li><a href="#nonveg-momos">Non-Veg Momos</a></li>
+          <li><a href="#sides-snacks">Sides &amp; Snacks</a></li>
+          <li><a href="#beverages-mojito">Beverages &amp; Mojito</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Order Now</h4>
+        <p>Tap below to chat directly with our kitchen team.</p>
+        <a id="footerWhatsAppBtn" href="#" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Order on WhatsApp</a>
+      </div>
+    </div>
+    <div class="footer-bottom">© <span id="yearSpan"></span> The Appetite Momos. All rights reserved.</div>
+  </footer>
+
+  <!-- Floating Mobile Cart Button -->
+  <button class="floating-cart" id="floatingCartBtn" aria-label="Open Cart">
+    🛒 <span id="floatCartCount">0</span> • <span id="floatCartTotal">₹0</span>
+  </button>
+
+  <!-- Cart Drawer -->
+  <aside class="drawer hidden" id="cartDrawer" aria-label="Shopping Cart">
+    <div class="drawer-head">
+      <h3>Your Order Bag</h3>
+      <button class="close-btn" id="closeCartBtn" aria-label="Close Cart">✕</button>
+    </div>
+    <div class="drawer-body" id="cartItemsContainer"></div>
+    <div class="drawer-foot">
+      <div class="min-order-msg hidden" id="minOrderWarning">
+        Minimum order is ₹300. Add <strong id="minOrderShortfall">₹300</strong> more to checkout.
+      </div>
+      <div class="subtotal-row">
+        <span>Grand Total</span>
+        <strong id="cartGrandTotal">₹0</strong>
+      </div>
+      <button class="btn btn-primary btn-full" id="openCheckoutBtn" disabled>Proceed to Checkout</button>
+    </div>
+  </aside>
+
+  <!-- Checkout Modal -->
+  <div class="modal-backdrop hidden" id="checkoutModal">
+    <div class="modal-card checkout-card">
+      <button class="close-btn" id="closeCheckoutBtn" aria-label="Close Checkout">✕</button>
+      <h2>Checkout — The Appetite Momos</h2>
+      <form id="checkoutForm" novalidate>
+        <div class="order-type-toggle">
+          <label><input type="radio" name="orderType" value="Home Delivery" checked /> Home Delivery</label>
+          <label><input type="radio" name="orderType" value="Pickup" /> Pickup</label>
+        </div>
+
+        <div class="form-grid">
+          <label>Full Name * <input type="text" id="custName" required placeholder="Your full name" /></label>
+          <label>Mobile Number * <input type="tel" id="custPhone" required maxlength="10" placeholder="10-digit mobile" /></label>
+          <label>Building / Flat No. * <input type="text" id="custFlat" required placeholder="Flat / Wing / House No." /></label>
+          <label>Area / Locality * <input type="text" id="custArea" required placeholder="Kher Section / Ambernath East" /></label>
+          <label>Landmark * <input type="text" id="custLandmark" required placeholder="Near garage / landmark" /></label>
+          <label>Pincode * <input type="text" id="custPincode" required maxlength="6" placeholder="421501" /></label>
+        </div>
+        <label class="full-field">Delivery Instructions <textarea id="custNotes" rows="2" placeholder="Less spicy chutney, extra napkins..."></textarea></label>
+
+        <div class="order-summary" id="checkoutSummary"></div>
+        <p class="form-error hidden" id="checkoutError"></p>
+
+        <button type="submit" class="btn btn-primary btn-full">PLACE ORDER ON WHATSAPP</button>
+      </form>
+
+      <div class="wa-confirm hidden" id="waConfirmBox">
+        <h3>WhatsApp Order Ready</h3>
+        <p>Your order details have been opened in WhatsApp (Order ID: <strong id="confirmOrderId"></strong>). <strong>Please tap Send inside WhatsApp to complete your order</strong> — orders are not placed automatically until sent.</p>
+        <button class="btn btn-outline" id="doneOrderBtn">Back to Menu</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Double-Tap / Click Image Lightbox -->
+  <div class="modal-backdrop hidden" id="lightboxModal">
+    <div class="lightbox-card">
+      <button class="close-btn light-close" id="closeLightboxBtn" aria-label="Close Image">✕</button>
+      <img id="lightboxImg" src="" alt="" />
+      <p id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <div class="backdrop hidden" id="drawerBackdrop"></div>
+  <script src="app.js"></script>
+</body>
+</html>
